@@ -1,0 +1,23 @@
+====================================================
+ THERMAL CAMERA ANOMALY REPORT
+ Generated: Fri Mar 13 00:31:16 2026
+ Frame ID:  2
+ Grid:      16 x 16
+ Min:  -55.00 C
+ Max:  180.00 C
+ Mean: 37.72 C
+ StdDev: 13.69 C
+ Anomalies: 7
+====================================================
+
+[  1] THRESHOLD  | Row   3 Col   5 |   145.00 C | Temperature 145C exceeds max threshold 120C
+[  2] THRESHOLD  | Row   9 Col   9 |   -55.00 C | Temperature -55C below min threshold -40C
+[  3] THRESHOLD  | Row  12 Col   7 |   180.00 C | Temperature 180C exceeds max threshold 120C
+[  4] OUTLIER    | Row   0 Col   0 |    99.00 C | Pixel deviates 61.2817C from mean (37.7183C), exceeds 3 std devs (13.6922C)
+[  5] OUTLIER    | Row   3 Col   5 |   145.00 C | Pixel deviates 107.282C from mean (37.7183C), exceeds 3 std devs (13.6922C)
+[  6] OUTLIER    | Row   9 Col   9 |   -55.00 C | Pixel deviates 92.7183C from mean (37.7183C), exceeds 3 std devs (13.6922C)
+[  7] OUTLIER    | Row  12 Col   7 |   180.00 C | Pixel deviates 142.282C from mean (37.7183C), exceeds 3 std devs (13.6922C)
+
+====================================================
+ END OF REPORT
+====================================================
